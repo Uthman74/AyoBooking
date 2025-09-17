@@ -1,0 +1,43 @@
+﻿
+<div id="ver-nav">
+    <nav class="navbar bg-primary navbar-dark">
+        <div class="navbar-brand">
+            <a asp-controller="Home" asp-action="Index">
+                <i id="ver-home" class="fa fa-home" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="ver-container">
+        <h3 class="text">Verify your email address</h3>
+        <p>Input your correct password to sigin into your AYO.booking.com account.</p>
+
+        <form>
+            <label for="pwd">Password</label>
+            <input type="pwd" class="form-control" placeholder="Enter your email address" id="pwd" required>
+            <br>
+            <div id="ver-f-pwd">
+                <a href="#">Forgetten Password</a>
+            </div>
+            <button type="button" class="ver-btn" onclick="login()">Login</button>
+        </form>
+
+        <hr>
+        <p id="ver-txt2" class="text">By signing in or creating an account, you agree with our Terms<br>& condition and Privacy statement</p>
+
+        <p id="ver-txt2" class="text">All rights reserved.</p>
+        <p id="ver-txt3" class="text">Coryright(2006-2025)-Booking.com<sup>TM</sup></p>
+    </div>
+</div>

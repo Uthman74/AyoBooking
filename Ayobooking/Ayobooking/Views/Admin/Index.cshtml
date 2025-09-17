@@ -1,0 +1,111 @@
+﻿@model Core.ViewModels.AdminDashboardViewModel
+
+@{
+    Layout = "~/Views/Shared/_AdminDashboardLayout.cshtml";
+}
+
+
+<div id="content">
+    <div class="container">
+        <h2 class="text"><b>Admin.</b>Dashboard</h2>
+    </div>
+
+    <div class="container">
+        <div class="card-columns">
+            <div class="card">
+                <div class="card-body">
+                    <div class="card-title"><b>TOTAL NO. OF CARS</b></div>
+                    <div class="card-text">
+                        <p><b> @Model?.TotalNoCars</b></p>
+                    </div>
+                    <div class="d-flex">
+                        <div class="card-link"><i class="fa fa-car" aria-hidden="true"></i></div>
+                        <div class="text ml-3"><b>Since Last Month</b></div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    <div class="card-title"><b>TOTAL NO. OF ROOM</b></div>
+                    <div class="card-text">
+                        <p><b> @Model?.TotalNoRooms</b></p>
+                    </div>
+                    <div class="d-flex">
+                        <div class="card-link"><i class="fa fa-home" aria-hidden="true"></i></div>
+                        <div class="text ml-3"><b>Since Last Month</b></div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    <div class="card-title"><b>TOTAL NO. OF REGISTERED USER</b></div>
+                    <div class="card-text">
+                        <p><b> @Model?.TotalNoRegisteredUsers</b></p>
+                    </div>
+                    <div class="d-flex">
+                        <div class="card-link"><i class="fa fa-user-circle" aria-hidden="true"></i></div>
+                        <div class="text ml-3"><b>Since Last Month</b></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h3 class="text"><b>User</b></h3>
+        <div class="table-responsive-sm">
+            <table class="table ">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Firstname</th>
+                        <th>Lastname</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Christiano</td>
+                        <td>Ronadlo</td>
+                        <td>cr7@example.com</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Davido</td>
+                        <td>Adeleke</td>
+                        <td>obo@example.com</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>July</td>
+                        <td>Dooley</td>
+                        <td>july@example.com</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Jummy</td>
+                        <td>Douglas</td>
+                        <td>jummy@example.com</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Christiano</td>
+                        <td>Ronadlo</td>
+                        <td>july@example.com</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Mary</td>
+                        <td>Moe</td>
+                        <td>mary@example.com</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="container">
+        <h3 class="text"><b>Report Overview</b></h3>
+        <canvas id="myChart" style="width:100%;max-width:80%"></canvas>
+    </div>
+</div>

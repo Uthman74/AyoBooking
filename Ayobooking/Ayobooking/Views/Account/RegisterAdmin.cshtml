@@ -1,0 +1,46 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "~/Views/Shared/_AdminAccountLayout.cshtml";
+}
+
+<div class="container-fluid bg-muted mt-5">
+    <h3 class="text text-center mb-3">Admin. Registration</h3>
+    <div id="Reg-box" class="container">
+        <h4 class="text text-center">Create an Account</h4>
+        <p class="text text-center">Enter your personal details to create account</p>
+
+        <div>
+            <form>
+                <div class="form-group2">
+                    <label for="phoneNO">Phone Number:</label>
+                    <input type="number" class="form-control" placeholder="Enter number" id="phoneNo" required>
+                </div>
+                <div class="form-group2">
+                    <label for="email">Email address:</label>
+                    <input type="email" class="form-control" placeholder="Enter email" id="email" required>
+                </div>
+                <div class="form-group2">
+                    <label for="pwd">Password:</label>
+                    <input type="password" class="form-control" placeholder="Enter password" id="pwd" required>
+                </div>
+                <div class="form-group2">
+                    <label for="pwd">Comfirm Password:</label>
+                    <input type="password" class="form-control" placeholder="Comfirm password" id="confirmpwd" required>
+                </div>
+                <div class="form-group2 form-check">
+                    <label class="form-check-label my-3">
+                        <input class="form-check-input" type="checkbox"> I agree and accept the <a href="#">terms and conditions</a>
+                    </label>
+                </div>
+                <button type="button" class="btn btn-primary btn-block" onclick="registerAdmin()"> Create Account </button>
+            </form>
+            <div>
+                <div class="text">
+                    Already have an account? <a asp-controller="Account" asp-action="Login">Log in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

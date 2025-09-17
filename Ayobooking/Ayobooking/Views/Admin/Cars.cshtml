@@ -1,0 +1,45 @@
+﻿
+@{
+    Layout = "~/Views/Shared/_AdminDashboardLayout.cshtml";
+}
+
+<div class="container-fluid bg-muted mt-5 pb-5">
+    <h3 class="text text-center mb-3">Create Car </h3>
+    <div id="Admin-Car-Reg-box" class="container">
+        <p class="text text-center">Enter the Car Details</p>
+
+        <div>
+            <form>
+                <div class="form-group2">
+                    <label>Car Name:</label>
+                    <input type="text" class="form-control" placeholder="Car name" id="carName" required>
+                </div>
+                <div class="form-group2">
+                    <label>Car Description:</label>
+                    <input type="text" class="form-control" placeholder="Car description" id="carDescription" required>
+                </div>
+                <div class="form-group2">
+                    <label>Car Model :</label>
+                    <input type="text" class="form-control" placeholder="Car model" id="carModel" required>
+                </div>
+                <div class="form-group2">
+                    <label>Car Color :</label>
+                    <input type="text" class="form-control" placeholder="Car color" id="carColor" required>
+                </div>
+                <div class="form-group2">
+                    <label>Car Brand :</label>
+                    <input type="text" class="form-control" placeholder="Car brand" id="carBrand" required>
+                </div>
+                <div class="form-group2">
+                    <label>Car Hire Rate :</label>
+                    <input type="number" class="form-control" id="carHireRate" required>
+                </div>
+                @* <div class="form-group2">
+                    <label>Car Hire Duration <small class="text-danger"> (No of days)</small> :</label>
+                    <input type="text" class="form-control" id="carHireDuration" required>
+                </div> *@
+                <button type="button" class="btn btn-primary btn-block mt-3" onclick="CarsRegistration()"> Submit </button>
+            </form>
+        </div>
+    </div>
+</div>

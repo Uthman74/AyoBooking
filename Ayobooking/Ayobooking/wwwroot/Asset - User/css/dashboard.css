@@ -1,0 +1,326 @@
+#loader {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  width: 120px;
+  height: 120px;
+  margin: -76px 0 0 -76px;
+  border: 16px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 16px solid #3498db;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Add animation to "page content" */
+.animate-bottom {
+  position: relative;
+  -webkit-animation-name: animatebottom;
+  -webkit-animation-duration: 1s;
+  animation-name: animatebottom;
+  animation-duration: 1s
+}
+
+@-webkit-keyframes animatebottom {
+  from { bottom:-100px; opacity:0 } 
+  to { bottom:0px; opacity:1 }
+}
+
+@keyframes animatebottom { 
+  from{ bottom:-100px; opacity:0 } 
+  to{ bottom:0; opacity:1 }
+}
+
+#myDiv {
+  display: none;
+}
+
+
+.navbar{
+    background-color: rgb(0, 109, 128);
+    box-sizing: none;
+}
+.navbar a{
+    color: blanchedalmond;
+    text-decoration: none;
+}
+form i{
+    color: blanchedalmond;
+}
+.dropdown-menu{
+    background-color: rgb(65, 210, 235);
+    width: 10px;
+    transition: all 2s;
+}
+.dropdown-toggle{
+     transition: all 2s;
+}
+.wrapper{
+    display: flex;
+    text-decoration: none;
+}
+
+#sidebar{
+    min-width: 250px;
+    max-width: 250px;
+    background-color: rgb(0, 109, 128);
+    color: bisque;
+    transition: all 1.5s;
+}
+#sidebar ul.components{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    line-height: 3.0rem;
+    border-bottom: 2px solid #47748b;
+}
+#sidebar ul li a{
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: antiquewhite;
+    display: block;
+}
+#sidebar ul li a:hover{
+    color: black;
+    background-color: rgb(65, 210, 235);
+}
+#sidebar ul li.active>a,
+a[aria-expanded="true"] {
+    color: rgb(0, 109, 128) !important;
+    background: rgb(65, 210, 235);
+}
+
+ul ul a{
+    font-size: 15px !important;
+    padding-left: 50px !important;
+    color: antiquewhite !important;
+    background: rgb(65, 210, 235);
+}
+#content{
+    width: 100%;
+    padding: 20px 0;
+
+}
+#content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: rgb(0, 109, 128);
+} 
+#content h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    padding-top: 10px;
+    color: rgb(0, 109, 128);
+} 
+
+.card{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: rgb(0, 109, 128);
+}
+.card a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(65, 210, 235);
+}
+.card:hover{
+     box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+
+.table{
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    box-shadow: 5px 5px 10px gray;
+}
+thead{
+    color: rgb(0, 109, 128);
+}
+tbody{
+    color: rgb(65, 210, 235);
+}
+.table:hover{
+    box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+tbody tr:hover{
+    background-color: rgb(137, 135, 135);
+    color: rgb(0, 109, 128);
+}
+
+canvas{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    padding: 20px;
+}
+canvas:hover{
+    box-shadow: 15px 15px 20px gray;
+    transition: all 1s;
+}
+#footer{
+    background-color: grey;
+    display: block;
+    padding-bottom: 0;
+}
+#footer p{
+    display: flex;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    #sidebar{
+        min-width: 60px;
+        max-width: 60px;
+    }
+    #content{
+        max-width: 85%;
+        padding:5px 0;
+    }
+    #tog{
+        position: absolute;
+        top: 25px;
+        left: 95px;
+        
+    }
+    #input{
+        position: absolute;
+        left: 140px;
+        max-width: 32%;
+       
+    }
+    #search{
+        position: relative;
+        left: 60px;
+    }
+    #name{
+        display: none;
+    }
+    #nav-dropdown{
+        display: -webkit-box;
+        position: relative;
+        left: 20px;
+    }
+    #nav-dropdown .dropdown-menu{
+        position: absolute;
+        left: -130px;
+    }
+    #nav-dropdown-menu{
+        display: none;
+        
+    } 
+    #container-drop i{
+        line-height: 3rem;
+    }
+    ul ul a{
+        position: absolute;
+        z-index: 1;
+    }
+    #p-img{
+        margin: 120px !important;
+    }
+    
+}
+
+#p-content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: rgb(65, 210, 235);
+} 
+#p-tab{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: rgb(0, 109, 128);
+    padding-bottom: 10px;
+}
+#p-tab a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(65, 210, 235);
+}
+#p-tab:hover{
+     box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+#p-tab button{
+    background-color: rgb(0, 109, 128);
+    color: bisque;
+    font-weight: bold;
+}
+#p-tab button:hover{
+    background-color: bisque;
+    color: rgb(0, 109, 128);
+    border: 2px solid rgb(0, 109, 128);
+   
+}
+textarea{
+    resize: none;
+}
+
+        /* CONTACT STYLING */
+#c-content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: rgb(65, 210, 235);
+} 
+
+#c-container{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: rgb(0, 109, 128);
+    padding-bottom: 10px;
+   
+}
+
+#c-content button{
+    background-color: rgb(0, 109, 128);
+    color: bisque;
+    font-weight: bold;
+}
+#c-content button:hover{
+    background-color: bisque;
+    color: rgb(0, 109, 128);
+    border: 2px solid rgb(0, 109, 128);
+   
+}
+
+/* REGISTER STYLING */
+#Reg-box{
+    top: 50px;
+    width: 400px;
+    border: 2px solid whitesmoke;
+    box-shadow: 5px 5px 10px 5px gray;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 20px;
+}
+
+form label{
+    font-weight: bolder;
+}
+
+#log-btn {
+    width: 100%;
+    text-align: justify;
+    background-color: rgb(0, 109, 128);
+    border: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: antiquewhite;
+}
+
+#log-btn:hover {
+    color: black;
+    background-color: rgb(65, 210, 235);
+}

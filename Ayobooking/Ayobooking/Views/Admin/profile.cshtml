@@ -1,0 +1,199 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminDashboardLayout.cshtml";
+}
+
+<div id="p-content">
+    <div class="container">
+        <div class="container">
+            <h2 class="text mt-3"><b>P</b>rofile</h2>
+        </div>
+        <div class="row ">
+            <div class="col-xm-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 mb-2">
+                <div class="card">
+                    <div class="card-body">
+                        <span id="p-img" style="margin: 80px;">
+                            <img src="~/Asset - User/img/img.jpg" alt="" width="35%" style="border-radius: 100%;">
+                        </span>
+                        <div class="card-text text-center mt-3">
+                            <p>
+                                <b>Uthman Ayomide</b><br>
+                                Web Developer
+                            </p>
+
+                        </div>
+                        <div class="card-link text-center">
+                            <a href="#">
+                                <i class="fa fa-tumblr-square" aria-hidden="true"></i><a>
+                                    <a href="#"><i class="fa fa-facebook-square" aria-hidden="true"></i></a>
+                                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                                    <a href="#"><i class="fa fa-twitter-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xm-12 col-sm-12 col-md-8 col-lg-8 col-xl-8 mb-2">
+                <div id="p-tab">
+                    <!-- Nav tabs -->
+                    <ul class="nav nav-tabs">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-toggle="tab" href="#home">Overview</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#menu1">Edit Profile</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#menu2">Settings</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#menu3">Change Password</a>
+                        </li>
+                    </ul>
+
+                    <!-- Tab panes -->
+                    <div class="tab-content">
+                        <div class="tab-pane container active" id="home">
+                            <h5 class="text mt-3">About</h5>
+                            <div class="font-italic">
+                                I’m a Full Stack Developer with experience building modern,
+                                scalable web applications from front-end interfaces to back-end APIs
+                                and databases. I specialize in technologies like JavaScript and SQL, and
+                                I’m passionate about writing clean, efficient code that solves real-world problems.
+                                I'm always learning and love working on collaborative, impactful projects.
+                            </div>
+                            <h5 class="text mt-3">Profile Details</h5>
+                            <div class="d-flex mb-2">
+                                <div class="container">Name</div>
+                                <div class="container">Uthman</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Company</div>
+                                <div class="container">Ayo Website Development Company</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Job</div>
+                                <div class="container">Website Developer</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Country</div>
+                                <div class="container">Nigeria</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Address</div>
+                                <div class="container">Ibadan, Oyo State, Nigeria</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Phone</div>
+                                <div class="container">+2348139726791</div>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <div class="container">Email</div>
+                                <div class="container">uthmanpc250@gmail.com</div>
+                            </div>
+                        </div>
+                        <div class="tab-pane container fade" id="menu1">
+                            <div>
+                                <div class="form-group">
+                                    <label for="email">Full Name:</label>
+                                    <input type="email" class="form-control" placeholder="Enter email" id="email">
+                                </div>
+                                <div class="form-group">
+                                    <label for="comment">About:</label>
+                                    <textarea class="form-control" rows="5" id="comment"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Company:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Job:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Country:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Address:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Phone:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Email:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Tiktok Profile:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Facebook Profile:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Instagram Profile:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Twitter Profile:</label>
+                                    <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                                </div>
+                                <div class="form-group form-check">
+                                    <label class="form-check-label">
+                                        <input class="form-check-input" type="checkbox"> Remember me
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                        </div>
+                        <div class="tab-pane container fade" id="menu2">
+                            <div class="d-flex">
+                                <div class="text">Email<br>Notification</div>
+                                <div class="ml-3">
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="customCheck" name="example1">
+                                        <label class="custom-control-label" for="customCheck">Changes made to your account</label>
+                                    </div>
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="customCheck" name="example1">
+                                        <label class="custom-control-label" for="customCheck">Information on new products and services</label>
+                                    </div>
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="customCheck" name="example1">
+                                        <label class="custom-control-label" for="customCheck">Custom checkbox</label>
+                                    </div>
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="customCheck" name="example1">
+                                        <label class="custom-control-label" for="customCheck">Security alerts</label>
+                                    </div>
+                                    <div>
+                                        <button type="button" class="btn mt-3 ml-3">Save Changes</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane container fade" id="menu3">
+                            <div>
+                                <div class="form-group">
+                                    <label for="email">Current Password:</label>
+                                    <input type="email" class="form-control" placeholder="current password" id="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">New Password:</label>
+                                    <input type="password" class="form-control" placeholder="new password" id="pwd" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pwd">Confirm New Password:</label>
+                                    <input type="password" class="form-control" placeholder="confirm new password" id="pwd" required>
+                                </div>
+                                <button type="submit" class="btn">Change Password</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

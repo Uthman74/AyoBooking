@@ -1,0 +1,1093 @@
+#title{
+	font-weight: bold;
+	color: white;
+	margin-left: 60px;
+}
+
+.navbar{
+    margin-right: 70px;
+}
+
+#collapsibleNavbar a{
+	font-size: 13px;
+	font-weight: bold;
+	border: 1px solid blue;
+	border-radius: 5px;
+	margin-inline-start: 10px;
+	background-color: white;
+	color: blue;
+	padding: 5px;
+}
+
+#collapsibleNavbar a:hover{
+	background-color: blue;
+	color: white;
+}
+
+.btn-group{
+	margin-top: -10px;
+    margin-left: 70px;
+    font-size: 13px;
+}
+
+.fa{
+    margin: 5px;
+}
+#container{
+	width: 100%;
+	min-height: 280px;
+	background-image: url(../img/depositphotos_18702415-stock-photo-majorca-cathedral.jpg);
+	background-position: 100% 100%;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+#head{
+	font-weight: bold;
+	margin-left: 40px;
+}
+#pgh{
+	margin-left: 80px;
+	margin-top: -20px;
+}
+#btn{
+	padding: 5px;
+	border-radius: 3px;
+	margin-top: -5px;
+	margin-left: 80px;
+}
+
+.form-group{
+    background-color: gold;
+    border: 3px solid gold;
+}
+
+/* #checkbox{
+    margin-left: 70px;
+} */
+
+#section{
+	margin-top: -40px;
+}
+
+#sub-head{
+    margin-left: 70px;
+    font-weight: bold;
+}
+
+#sub-pgh{
+    margin-left: 70px;
+	font-size: 12px;
+}
+
+#h-card{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+#card-img{
+	width: 100px;
+	height: 100px;
+	position: absolute;
+	top: 20px;
+	right: 20px;
+}
+#card-link{
+	background-color: blue;
+	color: white;
+	padding: 7px;
+	font-weight: bold;
+	border-radius: 5px;
+}
+#card-link:hover{
+	background-color: aqua;
+}
+#span1{
+	border: 10px solid blue;
+	border-radius: 100%;
+	width: 0px;
+	height: 1px;
+	margin-left: 600px;
+	margin-top: 30px;
+}
+
+#demo{
+	margin-left: 70px;
+    margin-right: 70px;
+}
+
+#text-1{
+    color: white;
+	font-size: 22px;
+	font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#card-1{
+    background-image: url(../img/img2/place1.jpg);
+    background-position: center;
+    height: 250px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+#card-2{
+    background-image: url(../img/img2/place2.jpg);
+    background-position: center;
+    height: 250px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+#card-3{
+    background-image: url(../img/img2/place3.jpg);
+    background-position: center;
+    height: 250px;
+	margin-bottom: 20px;
+}
+#card-4{
+    background-image: url(../img/img2/place4.jpg);
+    background-position: center;
+    height: 250px;
+	margin-bottom: 20px;
+}
+#card-5{
+    background-image: url(../img/img2/place5.jpg);
+    background-position: center;
+    height: 250px;
+	margin-bottom: 20px;
+}
+
+#nav-pills{
+    margin-left: 70px;
+	margin-top: 20px;
+}
+#nav-pills a{
+    margin: 10px;
+    color: black;
+    font-size: 12px;
+    padding: 20px;
+}
+
+#places{
+	margin-left: 70px;
+}
+#places img{
+	height: 150px;
+	width: 200px;
+	border-radius: 25px;
+	margin: 20px 0px;
+	padding: 10px;
+}
+
+#caption.text{
+	margin-top: -15px;
+	margin-left: 20px;
+	font-size: 15px;
+	font-weight: bold;
+	color: black;
+}
+
+#sub-caption{
+	margin-top: -15px;
+	margin-left: 20px;
+	font-size: 10px;
+	color: black;
+	text-decoration: none;
+}
+
+#carousel-card1{
+	width: 280px;
+	margin-inline-end: 10px;
+	margin-top: 20px;
+	box-shadow: 3px 3px 3px 3px;
+    color: grey;
+}
+
+#carousel-card1 span{
+	height: 23px;
+	background-color: blue;
+	padding: 3.5px;
+	font-size: 11px;
+	color: white;
+	border-radius: 5px 5px 5px 0px;
+	margin-top: 8px;
+	margin-left: -10px;
+}
+
+.foot-text{
+	font-size: 10px;
+    margin-top: 60px;
+    margin-left: -65px;
+}
+.foot-text1{
+	font-size: 10px;
+    margin-top: -15px;
+    margin-left: -32px;
+}
+.foot-text2{
+	font-size: 9px;
+    font-weight: bold;
+    margin-top: -15px;
+    position: absolute;
+	right: 15px;
+}
+
+#carousel-card2{
+	margin-inline-end: 10px;
+	width: 280px;
+	margin-top: 20px;
+	box-shadow: 3px 3px 3px 3px;
+    color: grey;
+}
+#card-title{
+	font-size: 12px;
+	font-weight: bold;
+	margin-top: -15px;
+	margin-left: -10px;
+}
+#card-text{
+	font-size: 10px;
+	margin-top: -13px;
+	margin-left: -10px;
+}
+#card-text2{
+	font-size: 10px;
+	margin-top: 12px;
+	margin-left: 5px;
+	width: 140px;
+}
+
+#carousel-card2 span{
+	height: 23px;
+	background-color: blue;
+	padding: 3.5px;
+	font-size: 11px;
+	color: white;
+	border-radius: 5px 5px 5px 0px;
+	margin-top: 8px;
+	margin-left: -10px;
+}
+
+
+.ft-text{
+	margin-top: 40px; 
+	font-size: 10px; 
+	margin-left: -43px;
+}
+.ft-text2{
+	margin-top: -14px;
+	font-size: 10px;
+	position: relative; 
+	right: -20px;
+	font-weight: bold;
+}
+
+#container-span{
+	border: 1px solid gainsboro; 
+	border-radius: 5px;
+	box-shadow: 2px 2px 2px 2px;
+	margin-top: 40px; 
+	margin-bottom: 40px;
+	height: 330px;
+}
+
+#span2{
+	background-color: blue;
+	border: 10px solid blue;
+	border-radius: 100%;
+	width: 410px;
+	height: 330px;
+	margin-left: 150px;
+}
+
+#span-txt{
+	position: relative;
+	top: 90px;
+    left: 90px;
+	color: white;
+	font-weight: bolder;
+	font-size: 22px;
+}
+#span-btn{
+	color: blue;
+	font-size: 12px;
+	font-weight: bold;
+	position: relative;
+	top: 110px;
+    left: 80px;
+    width: 230px;
+}
+
+#container-span img{
+	width: 500px;
+	position: relative;
+	top: -115px;
+	left: 400px;
+	
+}
+
+#rows{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 10px;
+}
+
+#rows a{
+    color: black;
+}
+
+#services{
+    font-size: 10px;
+    width: 100%;
+	margin-left: -30px;
+}
+
+#footer{
+    background-color:silver;
+}
+
+#footer-text{
+	font-size: 19px;
+	font-weight: bold;
+}
+
+#rows2{
+    margin-left: 70px;
+    font-size: 14px;
+}
+
+#rows2 a{
+    color: black;
+	line-height: 1.5rem;
+}
+
+#NGN{
+    margin-left: 70px;
+    margin-top: 20px;
+      
+}
+
+#NGN .text{
+    font-size: 13px; 
+    margin-left: 80px;
+}
+
+#NGN .fa{
+    font-size: 30px; 
+    position: relative;
+    top: 30px;
+}
+
+#hr{
+    width: 90%;
+    margin-top: 20px;
+}
+
+#footer2{
+    font-size: 14px;
+}
+#txt-logo{
+    color: blue;
+    text-align: center;
+    margin-top: 25px;
+    padding-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    #span1 {
+        display: none;
+    }
+}
+
+/* ATTRACTION STYLYING */
+
+#Atr-title{
+	font-weight: bold;
+	color: white;
+    margin-left: 60px;
+}
+.navbar{
+    margin-right: 70px;
+}
+#Atr-user{
+	color: white;
+    margin-left: 800px;
+}
+
+.btn-group{
+    margin-left: 60px;
+}
+.btn{
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.fa{
+    margin: 5px;
+}
+#Atr-h4{
+    font-weight: bold;
+    margin-left: 70px;
+}
+#Atr-pgh1{
+    margin-top: -10px;
+    padding-bottom: 60px;
+    margin-left: 70px;
+}
+
+.form-group{
+    width: 88%;
+    margin-left: 70px;
+    margin-top: -33px;
+    background-color: gold;
+    border: 3px solid gold;
+}
+
+#Atr-h6{
+    margin-left: 70px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+#Atr-btn1{
+   font-size: 20px;
+}
+
+#Atr-card1{
+    background-image: url(../img/img2/att1.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+#Atr-card2{
+    background-image: url(../img/img2/att2.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+#Atr-card3{
+    background-image: url(../img/img2/att3.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+#Atr-card4{
+    background-image: url(../img/img2/att4.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+#Atr-card5{
+    background-image: url(../img/img2/att5.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+#Atr-card6{
+    background-image: url(../img/img2/att6.jpg);
+    background-position: 100% 100%;
+    height: 200px;
+}
+
+.card-columns a:hover{
+    font-size: 10px;
+}
+
+#Atr-text{
+    position: relative;
+    top: 120px;
+    color: white;
+}
+
+#Atr-hr{
+    width: 90%;
+    margin-top: 20px;
+}
+
+#Atr-h-card{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+#Atr-card-img{
+	width: 100px;
+	height: 100px;
+	position: absolute;
+	top: 20px;
+	right: 20px;
+}
+#Atr-card-link{
+	background-color: blue;
+	color: white;
+	padding: 7px;
+	font-weight: bold;
+	border-radius: 5px;
+}
+
+#Atr-flex{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.d-flex i{
+    font-size: 20px;
+    color: green;
+}
+#Atr-h-flex{
+    font-size: 11px;
+    font-weight: bold;
+}
+#Atr-p-flex{
+    font-size: 11px;
+}
+#Atr-pgh2{
+    margin-left: 70px;
+    margin-top: -15px;
+    font-size: 12px;
+}
+
+#Atr-nav-pills{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+#Atr-nav-pills a{
+    margin: 5px;
+    color: black;
+    font-size: 12px;
+    padding: 10px;
+}
+.card-deck{
+    height: 150px;
+}
+#Atr-card-1{
+    background-image: url(../img/img2/att1.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+}
+#Atr-card-2{
+    background-image: url(../img/img2/att2.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+}
+#Atr-card-3{
+    background-image: url(../img/img2/att3.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+}
+#Atr-card-4{
+    background-image: url(../img/img2/att4.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+}
+#Atr-card-5{
+    background-image: url(../img/img2/att5.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-6{
+    background-image: url(../img/img2/att6.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-7{
+    background-image: url(../img/img2/att2.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-8{
+    background-image: url(../img/img2/att3.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-9{
+    background-image: url(../img/img2/att4.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-10{
+    background-image: url(../img/img2/att5.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-11{
+    background-image: url(../img/img2/att6.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-12{
+    background-image: url(../img/img2/att2.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-13{
+    background-image: url(../img/img2/att3.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-14{
+    background-image: url(../img/img2/att4.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-15{
+    background-image: url(../img/img2/att5.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-card-16{
+    background-image: url(../img/img2/att6.jpg);
+    background-position: 100% 100%;
+    height: 150px;
+    width: 250px;
+    margin-top: 20px;
+}
+#Atr-text-1{
+    position: relative;
+    top: 70px;
+    color: white;
+}
+
+#Atr-third-card{
+    position: relative;
+    top: 550px;
+    font-size: 10px;
+    margin-bottom: 600px;
+}
+
+/*#Atr-footer{
+    position: relative;
+    top: 600px;
+    background-color:silver;
+}
+
+#Atr-rows{
+    margin-left: 70px;
+    font-size: 10px;
+}
+
+#Atr-rows a{
+    color: black;
+}
+
+#Atr-NGN{
+    margin-left: 70px;
+    margin-top: 40px;
+      
+}
+
+#Atr-NGN .text{
+    font-size: 13px; 
+    margin-left: 80px;
+}
+
+#Atr-NGN .fa{
+    font-size: 30px; 
+    position: absolute;
+    left: 90px;
+    top: 180px;
+}
+
+#Atr-footer2{
+    font-size: 12px;
+}
+#Atr-txt-logo{
+    color: blue;
+    text-align: center;
+    margin-top: 25px;
+    padding-bottom: 10px;
+}
+*/
+/* RENT STYLING */
+
+#Re-title{
+	font-weight: bold;
+	color: white;
+    margin-left: 60px;
+}
+#Re-user{
+	color: white;
+}
+
+.navbar{
+    margin-right: 70px;
+}
+
+.btn-group{
+    margin-left: 60px;
+}
+.btn{
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.fa{
+    margin: 5px;
+}
+#Re-h4{
+    font-weight: bold;
+    margin-left: 70px;
+}
+#Re-pgh1{
+    margin-top: -10px;
+    margin-left: 70px;
+}
+
+#Re-jumbo{
+    margin-bottom: 40px;
+}
+
+#Re-checkbox{
+    margin-left: 60px;
+}
+
+.form-group{
+    width: 88%;
+    margin-left: 70px;
+    margin-top: -33px;
+    background-color: gold;
+    border: 3px solid gold;
+}
+#Re-btn1{
+   font-size: 20px;
+}
+
+#Re-sub-head{
+    margin-left: 70px;
+    font-weight: bold;
+}
+
+#Re-logos {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+#Re-logos img{
+    width: 100px;
+    height: 50px;
+    margin: 25px;
+    margin-left: 70px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+#Re-logo-txt{
+    font-size: 13px;
+}
+
+#Re-h-card{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+#Re-card-img{
+	width: 100px;
+	height: 100px;
+	position: absolute;
+	top: 20px;
+	right: 20px;
+}
+#Re-card-link{
+	background-color: blue;
+	color: white;
+	padding: 7px;
+	font-weight: bold;
+	border-radius: 5px;
+}
+
+#accordion{
+    margin: 20px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+#Re-services{
+    font-size: 10px;
+    width: 70%;
+}
+
+@media (max-width: 600px) {
+    #Re-services1 {
+        display: none;
+    }
+
+    .form-group {
+        width: 88%;
+        margin-left: 40px;
+        margin-top: -33px;
+        background-color: gold;
+        border: 3px solid gold;
+    }
+}
+
+/*#Re-footer{
+    background-color:silver;
+}
+
+#Re-rows{
+    margin-left: 70px;
+    font-size: 10px;
+}
+
+#Re-rows a{
+    color: black;
+}
+
+#Re-NGN{
+    margin-left: 70px;
+    margin-top: 40px;
+      
+}
+
+#Re-NGN .text{
+    font-size: 13px; 
+    margin-left: 80px;
+}
+
+#Re-NGN .fa{
+    font-size: 30px; 
+    position: relative;
+    left: 10px;
+    top: 30px;
+}
+
+#Re-footer2{
+    font-size: 12px;
+}
+#Re-txt-logo{
+    color: blue;
+    margin-left: 500px;
+    margin-top: 25px;
+    margin-bottom: 0px;
+    padding-bottom: 10px;
+}
+*/
+/* LOGIN STYLING */
+
+#log-nav nav{
+    width: 100%;
+}
+
+#log-home{
+    color: white;
+    font-size: 30px;
+}
+
+.log-container{
+    margin-top: 20px;
+    max-width: 30%;
+    margin-left: 450px;
+}
+
+form .form-control{
+    mask-border-width: 100%;
+    border: 2px solid blue;
+}
+.log-btn{
+    background-color: blue;
+    color: white;
+    width: 100%;
+}
+
+/*#log-Sign-up{
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+}*/
+
+#log-hr1{
+    max-width: 20%;
+   
+}
+#log-hr2{
+    max-width: 20%;
+   
+}
+#log-fa1{
+    border: 1px solid gray;
+    border-radius: 2px;
+    padding: 15px;
+    margin-top: -10px;
+}
+
+#log-txt2{
+    font-size: 12px;
+    text-align: center;
+    margin-top: -10px;
+}
+#log-txt3{
+    font-size: 12px;
+    text-align: center;
+    margin-top: -18px;
+}
+
+@media (max-width: 1100px) {
+    .log-container {
+        margin-left: 350px;
+    }
+}
+
+@media (max-width: 800px) {
+    .log-container {
+        max-width: 50%;
+        margin-left: 200px;
+    }
+}
+@media (max-width: 600px) {
+    .log-container {
+        max-width: 50%;
+        margin-left: 100px;
+    }
+  
+}
+
+
+/* REGISTER STYLING */
+
+#Reg-container1{
+    background-image: url(../img/img3/reg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.Reg-box{
+    position: relative;
+    left: 400px;
+    top: 35px;
+    width: 400px;
+    height: 525px;
+    background: transparent;
+    border: 1px solid whitesmoke;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 20px;
+}
+
+form label{
+    font-weight: bolder;
+    
+}
+
+.Reg-checkbox{
+    color: white !important;
+}
+
+#Reg-Sign-up{
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+#Reg-Sign-up a{
+    color: white;
+}
+
+@media (max-width: 1000px) {
+    .Reg-box {
+        margin-left: -100px;
+    }
+}
+
+@media (max-width: 800px) {
+    .Reg-box {
+        margin-left: -200px;
+    }
+}
+
+@media (max-width: 650px) {
+    .Reg-box {
+        margin-left: -300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .Reg-box {
+        margin-left: -350px;
+    }
+}
+
+/* VERIFY STYLING */
+
+#ver-nav nav{
+    width: 100%;
+}
+
+#ver-home{
+    color: white;
+    font-size: 30px;
+}
+
+.ver-container{
+    margin-top: 30px;
+    max-width: 30%;
+    margin-left: 450px;
+}
+
+form .form-control{
+    max-width: 100%;
+    border: 2px solid blue;
+}
+
+#ver-f-pwd{
+    margin-top: -15px;
+    font-size: 12px;
+}
+.ver-btn{
+    background-color: blue;
+    color: white;
+    width: 100%;
+    margin-top: 5px;
+}
+
+#ver-txt2{
+    font-size: 12px;
+    text-align: center;
+}
+#ver-txt3{
+    font-size: 12px;
+    text-align: center;
+    margin-top: -18px;
+}
+
+@media (max-width: 1100px) {
+    .ver-container {
+        margin-left: 350px;
+    }
+}
+
+@media (max-width: 800px) {
+    .ver-container {
+        max-width: 50%;
+        margin-left: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .ver-container {
+        max-width: 50%;
+        margin-left: 100px;
+    }
+}

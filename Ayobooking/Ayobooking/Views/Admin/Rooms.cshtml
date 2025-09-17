@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "~/Views/Shared/_AdminDashboardLayout.cshtml";
+}
+
+<div class="container-fluid bg-muted mt-5 pb-5">
+    <h3 class="text text-center mb-3">Admin. Room Form</h3>
+    <div id="Admin-Car-Reg-box" class="container">
+        <p class="text text-center">Enter the Room Details</p>
+
+        <div>
+            <form>
+                <div class="form-group2">
+                    <label>Room Name:</label>
+                    <input type="text" class="form-control" placeholder="Room Name" id="roomName" required>
+                </div>
+                <div class="form-group2">
+                    <label>Room Type:</label>
+                    <input type="text" class="form-control" placeholder="Room type" id="roomType" required>
+                </div>
+                <div class="form-group2">
+                    <label>Room Description:</label>
+                    <textarea class="form-control" id="roomDescription" style="height:100px; resize:none;"></textarea>
+                </div>
+                
+                @* <div class="form-group2">
+                    <label>Room Image :</label>
+                    <input type="file" class="form-control" id="roomImage" required>
+                </div> *@
+                <div class="form-group2">
+                    <label>Room Price :</label>
+                    <input type="number" class="form-control" id="roomPrice" required>
+                </div>
+               
+                <button type="button" class="btn btn-primary btn-block mt-3" onclick="RoomsRegistration()"> Create </button>
+            </form>
+        </div>
+    </div>
+</div>

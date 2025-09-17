@@ -1,0 +1,372 @@
+#loader {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  width: 120px;
+  height: 120px;
+  margin: -76px 0 0 -76px;
+  border: 16px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 16px solid #3498db;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Add animation to "page content" */
+.animate-bottom {
+  position: relative;
+  -webkit-animation-name: animatebottom;
+  -webkit-animation-duration: 1s;
+  animation-name: animatebottom;
+  animation-duration: 1s
+}
+
+@-webkit-keyframes animatebottom {
+  from { bottom:-100px; opacity:0 } 
+  to { bottom:0px; opacity:1 }
+}
+
+@keyframes animatebottom { 
+  from{ bottom:-100px; opacity:0 } 
+  to{ bottom:0; opacity:1 }
+}
+
+#myDiv {
+  display: none;
+}
+
+
+.navbar{
+    background-color: purple;
+    box-sizing: border-box;
+}
+.navbar a{
+    color: blanchedalmond;
+    text-decoration: none;
+}
+.navbar-brand {
+    color: blanchedalmond;
+}
+form i{
+    color: blanchedalmond;
+}
+.dropdown-menu{
+    background-color: palevioletred;
+    width: 10px;
+    transition: all 2s;
+}
+.dropdown-toggle{
+     transition: all 2s;
+}
+.wrapper{
+    display: flex;
+    text-decoration: none;
+}
+
+#sidebar{
+    min-width: 250px;
+    max-width: 250px;
+    background-color: purple;
+    color: bisque;
+    transition: all 1.5s;
+}
+#sidebar ul.components{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    line-height: 3.0rem;
+    border-bottom: 2px solid #47748b;
+}
+#sidebar ul li a{
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: antiquewhite;
+    display: block;
+}
+#sidebar ul li a:hover{
+    color: black;
+    background-color: palevioletred;
+}
+#sidebar ul li.active>a,
+a[aria-expanded="true"] {
+    color: rgb(108, 22, 22) !important;
+    background: plum;
+}
+
+ul ul a{
+    font-size: 15px !important;
+    padding-left: 50px !important;
+    color: purple !important;
+    background: plum;
+}
+#content{
+    max-width: 100%;
+    padding-left: 25px;
+    
+
+}
+#content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: palevioletred;
+} 
+#content h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    padding-top: 10px;
+    color: palevioletred;
+} 
+
+.card{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: purple;
+}
+
+.card-title {
+    text-decoration: none;
+    font-weight: bold;
+    color: palevioletred;
+}
+.card:hover{
+     box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+
+.table{
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    box-shadow: 5px 5px 10px gray;
+}
+thead{
+    color: purple;
+}
+tbody{
+    color: palevioletred;
+}
+.table:hover{
+    box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+tbody tr:hover{
+    background-color: rgb(137, 135, 135);
+    color: rgb(101, 18, 46);
+}
+
+canvas{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    padding: 20px;
+}
+canvas:hover{
+    box-shadow: 15px 15px 20px gray;
+    transition: all 1s;
+}
+#footer{
+    background-color: grey;
+    display: block;
+   
+}
+    #footer p {
+        display: flex;
+        font-weight: bold;
+        margin-bottom: 0;
+    }
+
+@media (max-width: 600px) {
+    #sidebar{
+        min-width: 60px;
+        max-width: 60px;
+    }
+    #content {
+        max-width: 100%;
+        padding-left: 25px;
+    }
+    #tog{
+        position: absolute;
+        top: 25px;
+        left: 95px;
+        
+    }
+    #input{
+        position: absolute;
+        left: 140px;
+        max-width: 32%;
+       
+    }
+    #search{
+        position: relative;
+        left: 60px;
+    }
+    #name{
+        display: none;
+    }
+    #nav-dropdown{
+        display: -webkit-box;
+        position: relative;
+        left: 20px;
+    }
+    #nav-dropdown .dropdown-menu{
+        position: absolute;
+        left: -130px;
+    }
+    #nav-dropdown-menu{
+        display: none;
+        
+    } 
+    #container-drop i{
+        line-height: 3rem;
+    }
+    ul ul a{
+        position: absolute;
+        z-index: 1;
+    }
+    #p-img{
+        margin: 120px !important;
+    }
+    
+}
+
+#p-content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: palevioletred;
+} 
+#p-tab{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: purple;
+    padding-bottom: 10px;
+}
+#p-tab a{
+    text-decoration: none;
+    font-weight: bold;
+    color: palevioletred;
+}
+#p-tab:hover{
+     box-shadow: 15px 15px 20px gray;
+     transition: all 1s;
+}
+#p-tab button{
+    background-color: purple;
+    color: bisque;
+    font-weight: bold;
+}
+#p-tab button:hover{
+    background-color: bisque;
+    color: purple;
+    border: 2px solid purple;
+   
+}
+textarea{
+    resize: none;
+}
+
+        /* CONTACT STYLING */
+#c-content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    color: palevioletred;
+} 
+
+#c-container{
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px gray;
+    color: purple;
+    padding-bottom: 10px;
+   
+}
+
+#c-content button{
+    background-color: purple;
+    color: bisque;
+    font-weight: bold;
+}
+#c-content button:hover{
+    background-color: bisque;
+    color: purple;
+    border: 2px solid purple;
+   
+}
+
+/* REGISTER STYLING */
+#Reg-box{
+    top: 50px;
+    width: 400px;
+    border: 2px solid whitesmoke;
+    box-shadow: 5px 5px 10px 5px gray;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 20px;
+}
+
+form label{
+    font-weight: bolder;
+}
+
+
+/* ADMIN CAR REGISTER STYLING */
+#Admin-Car-Reg-box {
+    top: 50px;
+    margin-left: 80px;
+    width: 650px;
+    border: 2px solid whitesmoke;
+    box-shadow: 5px 5px 10px 5px gray;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 20px;
+}
+
+form label {
+    font-weight: bolder;
+}
+@media (max-width: 900px) {
+    #Admin-Car-Reg-box {
+        top: 50px;
+        margin-left: 1px;
+        width: 400px;
+        border: 2px solid whitesmoke;
+        box-shadow: 5px 5px 10px 5px gray;
+        border-top-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    #Admin-Car-Reg-box {
+        top: 50px;
+        margin-left: 1px;
+        width: 400px;
+        border: 2px solid whitesmoke;
+        box-shadow: 5px 5px 10px 5px gray;
+        border-top-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        padding: 20px;
+    }
+}
+#log-btn {
+    width: 100%;
+    text-align: justify;
+    background-color: purple;
+    color: bisque;
+    border: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+    #log-btn:hover {
+        color: black;
+        background-color: palevioletred;
+    }

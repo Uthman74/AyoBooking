@@ -1,0 +1,18 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Ayobooking/.vs/Ayobooking/CopilotIndices
+/Ayobooking/.vs/Ayobooking/v17/.futdcache.v2
+/Ayobooking/.vs/Ayobooking/FileContentIndex
+/Ayobooking/.vs/Ayobooking/DesignTimeBuild
+/Ayobooking/.vs/Ayobooking/v17
+/Ayobooking/.vs/Ayobooking/ColorByRegexConfig.txt
+/Ayobooking/.vs/VSWorkspaceState.json
+/Ayobooking/.vs/slnx.sqlite
+/Ayobooking/Ayobooking/bin/Debug
+/Ayobooking/Ayobooking/obj
+/Ayobooking/Core/bin/Debug/net9.0
+/Ayobooking/Core/obj
+/Ayobooking/Logic/bin/Debug/net9.0
+/Ayobooking/Logic/obj
